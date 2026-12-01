@@ -2,6 +2,10 @@
 
 All notable changes to `asignua/filament-seo-files` are documented here.
 
+## v1.5.2 - 2026-12-01
+
+- Fixed: `seo-files:indexnow --all` (and loading `IndexNowCommand` at all) failed with a parse error on PHP 8.3: `new SitemapFile()->urls()` without parentheses is PHP 8.4-only syntax. The package works on PHP 8.3 again, as `composer.json` promises.
+
 ## v1.5.1 - 2026-11-20
 
 - Changelog only, no code changes: the `v1.5.0` tag shipped with this file still headed «Unreleased». Use `v1.5.1` for the same code with the corrected changelog.
