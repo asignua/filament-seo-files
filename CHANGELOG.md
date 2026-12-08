@@ -2,6 +2,12 @@
 
 All notable changes to `asignua/filament-seo-files` are documented here.
 
+## v1.5.3 - 2026-12-08
+
+- Fix: the SEO files page failed with a TypeError in apps that call `Date::use(CarbonImmutable::class)` (`SitemapFile::generatedAt()` declared `Illuminate\Support\Carbon`). It now returns `Carbon\CarbonInterface`.
+- The test suite also runs with immutable dates (extra CI step).
+- Upgrading: Composer bump, nothing to change.
+
 ## v1.5.2 - 2026-12-01
 
 - Fixed: `seo-files:indexnow --all` (and loading `IndexNowCommand` at all) failed with a parse error on PHP 8.3: `new SitemapFile()->urls()` without parentheses is PHP 8.4-only syntax. The package works on PHP 8.3 again, as `composer.json` promises.

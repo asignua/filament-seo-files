@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Asignua\FilamentSeoFiles\Support;
 
 use Asignua\FilamentSeoFiles\SeoFiles;
-use Illuminate\Support\Carbon;
+use Carbon\CarbonInterface;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\File;
@@ -50,7 +50,7 @@ class SitemapFile
         return File::exists($this->path());
     }
 
-    public function generatedAt(): ?Carbon
+    public function generatedAt(): ?CarbonInterface
     {
         return $this->exists()
             ? Date::createFromTimestamp((int) File::lastModified($this->path()), (string) config('app.timezone'))
