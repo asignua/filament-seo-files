@@ -43,7 +43,7 @@ without breaking your home page.
 
 The "SEO files" page: generate the sitemap and llms files, edit robots.txt.
 
-![The SEO files page](https://raw.githubusercontent.com/asignua/filament-seo-files/v1.0.3/art/seo-files-page.jpg)
+![The SEO files page with three cards: sitemap.xml, robots.txt and llms.txt / llms-full.txt, with Generate and Edit buttons](https://raw.githubusercontent.com/asignua/filament-seo-files/v1.0.3/art/seo-files-page.jpg)
 
 ![The SEO files page, dark mode](https://raw.githubusercontent.com/asignua/filament-seo-files/v1.0.3/art/seo-files-page-dark.jpg)
 
